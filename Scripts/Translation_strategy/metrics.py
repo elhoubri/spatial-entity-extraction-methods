@@ -1,28 +1,18 @@
-"""Precision, recall and F-measure from manually counted entities.
-
-TP: correct extracted entities, FP: wrong extracted entities,
-FN: reference entities that were missed.
 """
-import argparse
+Evaluation metrics for spatial entity extraction: Precision, Recall and F-measure.
 
+The metrics are calculated from manually counted entities:
 
-def compute_metrics(tp, fp, fn):
-    precision = tp / (tp + fp) if tp + fp else 0.0
-    recall = tp / (tp + fn) if tp + fn else 0.0
-    total = precision + recall
-    f_measure = 2 * precision * recall / total if total else 0.0
-    return precision, recall, f_measure
+- True Positives (TP): spatial entities correctly extracted by the model
+  and present in the reference dataset.
+- False Positives (FP): spatial entities extracted by the model
+  but absent from the reference dataset.
+- False Negatives (FN): spatial entities present in the reference dataset
+  but not extracted by the model.
 
+Precision = TP / (TP + FP)
+Recall = TP / (TP + FN)
+F-measure = 2 * (Precision * Recall) / (Precision + Recall)
+"""
 
-def main():
-    parser = argparse.ArgumentParser()
-    for name in ("tp", "fp", "fn"):
-        parser.add_argument(f"--{name}", type=int, required=True)
-    args = parser.parse_args()
-
-    precision, recall, f_measure = compute_metrics(args.tp, args.fp, args.fn)
-    print(f"Precision: {precision:.4f}\nRecall:    {recall:.4f}\nF-measure: {f_measure:.4f}")
-
-
-if __name__ == "__main__":
-    main()
+    
