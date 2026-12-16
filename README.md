@@ -27,6 +27,22 @@ Arabic texts related to epidemiological surveillance evaluated in terms of preci
 └── requirements.txt             # Dependencies
 ```
 
+##⚙️ How to Run
+
+1. Clone the Repository
+
+git clone https://github.com/your-username/spatial-entity-extraction-methods-from-arabic-texts-in-the-context-of-epidemiological-surveillance.git
+
+cd spatial-entity-extraction-methods-from-arabic-texts-in-the-context-of-epidemiological-surveillance
+
+Replace your-username with your GitHub username.
+
+2. Install Dependencies
+
+Make sure Python 3.8 or later is installed, then run:
+
+pip install -r requirements.txt
+
 ## 📊 Results
 
 We evaluated both strategies for extracting spatial entities from Arabic texts in the context of epidemiological surveillance using:
