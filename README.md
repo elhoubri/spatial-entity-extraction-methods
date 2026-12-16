@@ -24,7 +24,6 @@ Arabic texts related to epidemiological surveillance evaluated in terms of preci
 │       └── metrics.py           # Precision, recall, F-measure
 ├── LICENSE
 ├── README.md
-├── main.py                      # Main entry point
 └── requirements.txt             # Dependencies
 ```
 
