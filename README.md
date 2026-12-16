@@ -9,7 +9,7 @@ Arabic texts related to epidemiological surveillance evaluated in terms of preci
 </p>
 
 ## 🧩 Project Structure
-
+```
 ├── Images/                      # Pipeline figures
 ├── scripts/
 │   ├── translation_strategy/    # Translation-based approach
@@ -26,6 +26,7 @@ Arabic texts related to epidemiological surveillance evaluated in terms of preci
 ├── README.md
 ├── main.py                      # Main entry point
 └── requirements.txt             # Dependencies
+```
 
 ## 📊 Results
 
