@@ -13,7 +13,7 @@ Arabic texts related to epidemiological surveillance evaluated in terms of preci
 ├── Images/                      # Pipeline figures
 ├── scripts/
 │   ├── translation_strategy/    # Translation-based approach
-│   │   ├── translation.py       # DeepL, Microsoft Azure, Reverso
+│   │   ├── common.py       
 │   │   ├── spacy_extraction.py  # spaCy (small, medium, large)
 │   │   ├── gliner_extraction.py # GLiNER
 │   │   └── metrics.py           # Precision, recall, F-measure
