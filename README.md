@@ -7,3 +7,18 @@ This repository provides the implementation of the spatial entity extraction str
 The location of events plays a key role in epidemiological surveillance, as it allows epidemic outbreaks to be identified and their spread to be tracked. Several event-based surveillance systems rely on English translation before extracting spatial entities using pretrained models adapted to English. However, the step of translating Arabic texts prior to extraction can influence the quality of spatial entity recognition. This study compares two strategies for extracting spatial entities from
 Arabic texts related to epidemiological surveillance evaluated in terms of precision, recall, and F-measure. The first approach relies on machine translation using DeepL, Microsoft Azure, and Reverso, followed by the extraction of entities using the spaCy (small, medium, and large) and GLiNER models. The second strategy consists of directly extracting entities from Arabic texts by fine-tuning the AraBERT, AraELECTRA, ARBERT, and MARBERT models. The results indicate that the second approach offers superior performance, particularly with the AraBERT and AraELECTRA models, demonstrating the effectiveness of direct extraction on Arabic data compared to the translation-based strategy.
 </p>
+## 📁 Citation
+
+If you use this code, please cite the original paper:
+
+***Spatial Entity Extraction Methods from Arabic Texts in the Context of Epidemiological Surveillance: A Comparative Study***
+
+DOI:https://doi.org/10.26615/978-954-452-112-7_025
+
+## 📬 Contact
+
+If you have any questions, encounter issues with the code, or would like to know more about our work, please contact the corresponding author:
+
+📧 Personal email (permanent): fatimaezzahraelhoubri@gmail.com
+
+📧 Professional email: elhoubri.fatimaezzahra@usms.ac.ma
