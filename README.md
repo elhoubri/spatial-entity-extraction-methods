@@ -8,6 +8,26 @@ The location of events plays a key role in epidemiological surveillance, as it a
 Arabic texts related to epidemiological surveillance evaluated in terms of precision, recall, and F-measure. The first approach relies on machine translation using DeepL, Microsoft Azure, and Reverso, followed by the extraction of entities using the spaCy (small, medium, and large) and GLiNER models. The second strategy consists of directly extracting entities from Arabic texts by fine-tuning the AraBERT, AraELECTRA, ARBERT, and MARBERT models. The results indicate that the second approach offers superior performance, particularly with the AraBERT and AraELECTRA models, demonstrating the effectiveness of direct extraction on Arabic data compared to the translation-based strategy.
 </p>
 
+## 🧩 Project Structure
+
+```
+├── images/                      # Pipeline figures
+├── scripts/
+│   ├── translation_strategy/    # Translation-based approach
+│   │   ├── translation.py       # DeepL, Microsoft Azure, Reverso
+│   │   ├── spacy_extraction.py  # spaCy (small, medium, large)
+│   │   └── gliner_extraction.py # GLiNER
+│   ├── direct_strategy/         # Direct extraction from Arabic texts
+│   │   ├── data_loader.py       # Data loading
+│   │   ├── train.py             # Fine-tuning of Arabic models
+│   │   └── config.py            # Configuration
+│   └── metrics.py               # Precision, recall, F-measure
+├── LICENSE
+├── README.md
+├── main.py                      # Main entry point
+└── requirements.txt             # Dependencies
+```
+
 ## 📊 Results
 
 We evaluated both strategies for extracting spatial entities from Arabic texts in the context of epidemiological surveillance using:
