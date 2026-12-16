@@ -28,7 +28,7 @@ Arabic texts related to epidemiological surveillance evaluated in terms of preci
 ```
 ## 🔬 Methods
 
-### 1. Translation-based approach
+### 1. Translation
 
 ![Translation-based approach](Images/Pipline_translation.PNG)
 
