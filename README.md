@@ -31,7 +31,7 @@ Arabic texts related to epidemiological surveillance evaluated in terms of preci
 
 1. Clone the Repository
 ```
-git clone https://github.com/your-username/spatial-entity-extraction-methods-from-arabic-texts-in-the-context-of-epidemiological-surveillance.git
+git clone https://github.com/elhoubri/spatial-entity-extraction-methods-from-arabic-texts-in-the-context-of-epidemiological-surveillance.git
 ```
 
 ## 📊 Results
