@@ -26,7 +26,19 @@ Arabic texts related to epidemiological surveillance evaluated in terms of preci
 ├── README.md
 └── requirements.txt             # Dependencies
 ```
+## 🔬 Methods
 
+### 1. Translation-based approach
+
+![Translation-based approach](Images/Pipline_translation.PNG)
+
+### 2. English extraction strategy
+
+![Pipeline English Extraction Strategy](Images/Pipeline_English_Extraction_Strategy.png)
+
+### 3. Arabic extraction strategy
+
+![Pipeline Arabic Extraction Strategy](Images/Pipeline_Arabic_Extraction_Strategy.png)
 ## ⚙️ How to Run
 
 1. Clone the Repository
