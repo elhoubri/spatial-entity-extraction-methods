@@ -45,6 +45,12 @@ If you use this code, please cite the original paper:
 
 DOI:https://doi.org/10.26615/978-954-452-112-7_025
 
+Dataset:
+
+PADI-Location-AR-EN
+
+DOI: https://doi.org/10.18167/DVN1/ZA1YUO
+
 ## 📬 Contact
 
 If you have any questions, encounter issues with the code, or would like to know more about our work, please contact the corresponding author:
