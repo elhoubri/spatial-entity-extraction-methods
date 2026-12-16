@@ -1,3 +1,20 @@
+# =================================
+# Strategy 1: Translation-based approach
+# =================================
+torch
+transformers
+accelerate
+seqeval
+sentencepiece
+numpy
+pandas
+openpyxl
+spacy
+gliner
+# =================================
+# Strategy 2: Direct Arabic NER approach
+# =================================
+
 torch
 transformers
 accelerate
