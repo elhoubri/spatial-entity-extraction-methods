@@ -10,23 +10,22 @@ Arabic texts related to epidemiological surveillance evaluated in terms of preci
 
 ## 🧩 Project Structure
 
-```
-├── images/                      # Pipeline figures
+├── Images/                      # Pipeline figures
 ├── scripts/
 │   ├── translation_strategy/    # Translation-based approach
 │   │   ├── translation.py       # DeepL, Microsoft Azure, Reverso
 │   │   ├── spacy_extraction.py  # spaCy (small, medium, large)
-│   │   └── gliner_extraction.py # GLiNER
-│   ├── direct_strategy/         # Direct extraction from Arabic texts
-│   │   ├── data_loader.py       # Data loading
-│   │   ├── train.py             # Fine-tuning of Arabic models
-│   │   └── config.py            # Configuration
-│   └── metrics.py               # Precision, recall, F-measure
+│   │   ├── gliner_extraction.py # GLiNER
+│   │   └── metrics.py           # Precision, recall, F-measure
+│   └── direct_strategy/         # Direct extraction from Arabic texts
+│       ├── data_loader.py       # Data loading
+│       ├── train.py             # Fine-tuning of Arabic models
+│       ├── config.py            # Configuration
+│       └── metrics.py           # Precision, recall, F-measure
 ├── LICENSE
 ├── README.md
 ├── main.py                      # Main entry point
 └── requirements.txt             # Dependencies
-```
 
 ## 📊 Results
 
